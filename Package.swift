@@ -29,7 +29,7 @@ let package = Package(
         .binaryTarget(
             name: "AppLovinMediationAdjoeAdsAdapter",
             url: "https://artifacts.applovin.com/ios/com/applovin/mediation/adjoeads-adapter/AppLovinMediationAdjoeAdsAdapter-1.9.1.0.zip",
-            checksum: "TODO_SET_AT_PUBLISH"
+            checksum: "a043dca24223a960b65a9c0e955bbcc4261e53332d0d20a592a8043aa108d907"
         )
     ]
 )
